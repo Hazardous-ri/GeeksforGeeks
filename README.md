@@ -33,59 +33,30 @@ The repository is updated regularly as I solve new problems on GeeksforGeeks.
 
 ---
 
-## 📚 Topics Covered
+## 📚 Current Coverage
 
-* Arrays
-* Strings
-* Sorting
-* Searching
-* Binary Search
-* Hashing
-* Two Pointers
-* Sliding Window
-* Prefix Sum
-* Linked List
-* Stack
-* Queue
-* Trees
-* Binary Search Tree (BST)
-* Heap
-* Graph
-* Dynamic Programming
-* Greedy Algorithms
-* Recursion
-* Backtracking
-* Bit Manipulation
-* Matrix
-* Mathematics
-* Trie
-* Disjoint Set Union (DSU)
-* Miscellaneous Algorithms
+The checked-in solutions currently cover array problems, including a fixed-size
+sliding window and a missing/repeating value problem.
 
 ---
 
 ## 📂 Repository Structure
 
 ```text
-GeeksforGeeks-Solutions/
-│
-├── Arrays/
-├── Strings/
-├── Searching/
-├── Sorting/
-├── Linked List/
-├── Stack/
-├── Queue/
-├── Trees/
-├── Graph/
-├── Dynamic Programming/
-├── Greedy/
-├── Bit Manipulation/
-├── Mathematics/
-└── ...
+.
+├── Difficulty: Easy/
+│   ├── Max Sum Subarray of size K/
+│   │   ├── README.md
+│   │   └── max-sum-subarray-of-size-k.cpp
+│   └── Missing And Repeating/
+│       ├── README.md
+│       └── missing-and-repeating.cpp
+└── README.md
 ```
 
-Each folder contains accepted C++ solutions for the corresponding topic.
+Each problem directory keeps the platform problem statement beside its C++
+solution. The repository has no shared application or build system: each file
+is submitted and evaluated as an independent GeeksforGeeks solution.
 
 ---
 
